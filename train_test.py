@@ -292,4 +292,4 @@ eval_metrics = {
     "roc_auc":          round(roc_auc, 6),
     "confusion_matrix": conf_matrix.tolist(),
 }
-GPUProfiler.save_metrics(eval_metrics, "flash_attention_eval_metrics.json")
+GPUProfiler.save_metrics(eval_metrics, "flash_attention_eval_metrics.json") 
