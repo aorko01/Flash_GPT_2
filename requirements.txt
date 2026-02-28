@@ -32,3 +32,5 @@ tensorboard
 matplotlib
 
 dataclasses
+
+tiktoken
